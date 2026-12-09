@@ -9,7 +9,7 @@
 
 ## 🛠️ 技术栈
 
-<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; width: 100%; margin: 10px 0;">
+<p align="center">
   <img src="https://img.shields.io/badge/-C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" style="vertical-align: middle;">
   <img src="https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" style="vertical-align: middle;">
   <img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" style="vertical-align: middle;">
@@ -23,35 +23,24 @@
   <img src="https://img.shields.io/badge/-IAR-FF6600?style=for-the-badge&logoColor=white" alt="IAR" style="vertical-align: middle;">
   <img src="https://img.shields.io/badge/-Altium%20Designer-21A366?style=for-the-badge&logoColor=white" alt="Altium Designer" style="vertical-align: middle;">
   <img src="https://img.shields.io/badge/-Raspberry%20Pi-C51A4B?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" style="vertical-align: middle;">
-</div>
+</p>
 
-## 📊 GitHub 统计
+## 📊 代码与活跃概览
 
-<div align="center">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api?username=Luyuan3014&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub统计" />
-  <!-- <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=Luyuan3014&theme=tokyonight&hide_border=true" alt="GitHub连续提交记录" /> -->
-</div>
-
-<!-- <div align="center">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luyuan3014&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="最常用语言" />
-</div> -->
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Luyuan3014&theme=tokyo-night&hide_border=true&area=true&height=300" alt="活动图表" />
-</div>
-
-<!-- 贪吃蛇贡献图 -->
-## 🐍 贡献图
-
-<div align="center">
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luyuan3014/Luyuan3014/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Luyuan3014/Luyuan3014/output/github-contribution-grid-snake.svg" />
-    <img alt="贡献图" src="https://raw.githubusercontent.com/Luyuan3014/Luyuan3014/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="metrics/github-metrics-zh-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="metrics/github-metrics-zh.svg" />
+    <img alt="GitHub 代码与活跃概览" src="metrics/github-metrics-zh.svg" width="100%" />
   </picture>
-</div>
+</p>
 
----
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
-</div>
+## 🏙️ 3D 贡献城市
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-view-zh.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green-zh.svg" />
+    <img alt="3D 贡献城市" src="profile-3d-contrib/profile-night-view-zh.svg" width="100%" />
+  </picture>
+</p>

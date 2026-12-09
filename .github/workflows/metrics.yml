@@ -1,0 +1,39 @@
+name: Generate GitHub Metrics
+
+on:
+  schedule:
+    # 每天 UTC 19:00（北京时间 03:00）自动刷新
+    - cron: "0 19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-readme-assets
+  cancel-in-progress: false
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Generate bilingual light/dark metrics SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python3 .github/scripts/generate_metrics.py
+
+      - name: Commit and push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add metrics/
+          if git diff --cached --quiet; then
+            echo "Metrics are already up to date."
+            exit 0
+          fi
+          git commit -m "chore(profile): 更新代码与活跃概览"
+          git push
