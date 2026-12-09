@@ -36,4 +36,13 @@ jobs:
             exit 0
           fi
           git commit -m "chore(profile): 更新代码与活跃概览"
-          git push
+          for attempt in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then
+              exit 0
+            fi
+            echo "Push attempt ${attempt} failed; retrying..."
+            sleep 3
+          done
+          echo "Failed to push generated assets after 3 attempts."
+          exit 1
