@@ -4,11 +4,11 @@
   <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Segoe UI', Helvetica, Arial, sans-serif">
     <circle cx="28" cy="30" r="5" fill="#5B9BF0"/>
     <text x="40" y="34" fill="#F3F4F6" font-size="14" font-weight="600">GitHub Activity Overview</text>
-    <text x="876" y="34" text-anchor="end" fill="#94A3B8" font-size="11">Updated 2026-12-31</text>
+    <text x="876" y="34" text-anchor="end" fill="#94A3B8" font-size="11">Updated 2027-01-01</text>
     <line x1="24" y1="48" x2="876" y2="48" stroke="#262B36" stroke-width="1"/>
     <rect x="24" y="60" width="852" height="62" rx="10" fill="#161A22"/>
     <text x="42" y="80" fill="#94A3B8" font-size="11" font-weight="500">Contributions (1Y)</text>
-    <text x="42" y="108" fill="#5B9BF0" font-size="19" font-weight="700" style="font-variant-numeric: tabular-nums;">664</text>
+    <text x="42" y="108" fill="#5B9BF0" font-size="19" font-weight="700" style="font-variant-numeric: tabular-nums;">723</text>
     <line x1="237" y1="72" x2="237" y2="110" stroke="#262B36" stroke-width="1"/>
     <text x="255" y="80" fill="#94A3B8" font-size="11" font-weight="500">Public Repos</text>
     <text x="255" y="108" fill="#F3F4F6" font-size="19" font-weight="700" style="font-variant-numeric: tabular-nums;">8</text>
@@ -24,61 +24,61 @@
     <clipPath id="langClip"><rect x="24.0" y="160.0" width="404.0" height="10.0" rx="5"/></clipPath>
     <rect x="24.0" y="160.0" width="404.0" height="10.0" rx="5" fill="#1E2430"/>
     <g clip-path="url(#langClip)">
-      <rect x="24.0" y="160.0" width="114.6" height="10.0" fill="#3572A5"/>
-      <rect x="138.6" y="160.0" width="83.5" height="10.0" fill="#3178c6"/>
-      <rect x="222.1" y="160.0" width="79.4" height="10.0" fill="#f1e05a"/>
-      <rect x="301.5" y="160.0" width="36.7" height="10.0" fill="#00B4AB"/>
-      <rect x="338.2" y="160.0" width="24.0" height="10.0" fill="#663399"/>
+      <rect x="24.0" y="160.0" width="100.4" height="10.0" fill="#3572A5"/>
+      <rect x="124.4" y="160.0" width="66.9" height="10.0" fill="#3178c6"/>
+      <rect x="191.4" y="160.0" width="63.5" height="10.0" fill="#f1e05a"/>
+      <rect x="254.9" y="160.0" width="61.8" height="10.0" fill="#A97BFF"/>
+      <rect x="316.6" y="160.0" width="29.7" height="10.0" fill="#555555"/>
     </g>
     <circle cx="28" cy="186" r="4" fill="#3572A5"/>
     <text x="38" y="190" fill="#F3F4F6" font-size="11.5" font-weight="500">Python</text>
-    <text x="214" y="190" text-anchor="end" fill="#94A3B8" font-size="11" style="font-variant-numeric: tabular-nums;">28.4%</text>
+    <text x="214" y="190" text-anchor="end" fill="#94A3B8" font-size="11" style="font-variant-numeric: tabular-nums;">24.9%</text>
     <circle cx="234" cy="186" r="4" fill="#3178c6"/>
     <text x="244" y="190" fill="#F3F4F6" font-size="11.5" font-weight="500">TypeScript</text>
-    <text x="420" y="190" text-anchor="end" fill="#94A3B8" font-size="11" style="font-variant-numeric: tabular-nums;">20.7%</text>
+    <text x="420" y="190" text-anchor="end" fill="#94A3B8" font-size="11" style="font-variant-numeric: tabular-nums;">16.6%</text>
     <circle cx="28" cy="206" r="4" fill="#f1e05a"/>
     <text x="38" y="210" fill="#F3F4F6" font-size="11.5" font-weight="500">JavaScript</text>
-    <text x="214" y="210" text-anchor="end" fill="#94A3B8" font-size="11" style="font-variant-numeric: tabular-nums;">19.7%</text>
-    <circle cx="234" cy="206" r="4" fill="#00B4AB"/>
-    <text x="244" y="210" fill="#F3F4F6" font-size="11.5" font-weight="500">Dart</text>
-    <text x="420" y="210" text-anchor="end" fill="#94A3B8" font-size="11" style="font-variant-numeric: tabular-nums;">9.1%</text>
-    <circle cx="28" cy="226" r="4" fill="#663399"/>
-    <text x="38" y="230" fill="#F3F4F6" font-size="11.5" font-weight="500">CSS</text>
-    <text x="214" y="230" text-anchor="end" fill="#94A3B8" font-size="11" style="font-variant-numeric: tabular-nums;">5.9%</text>
+    <text x="214" y="210" text-anchor="end" fill="#94A3B8" font-size="11" style="font-variant-numeric: tabular-nums;">15.7%</text>
+    <circle cx="234" cy="206" r="4" fill="#A97BFF"/>
+    <text x="244" y="210" fill="#F3F4F6" font-size="11.5" font-weight="500">Kotlin</text>
+    <text x="420" y="210" text-anchor="end" fill="#94A3B8" font-size="11" style="font-variant-numeric: tabular-nums;">15.3%</text>
+    <circle cx="28" cy="226" r="4" fill="#555555"/>
+    <text x="38" y="230" fill="#F3F4F6" font-size="11.5" font-weight="500">C</text>
+    <text x="214" y="230" text-anchor="end" fill="#94A3B8" font-size="11" style="font-variant-numeric: tabular-nums;">7.4%</text>
     <text x="468" y="146" fill="#94A3B8" font-size="11" font-weight="600">30-Day Commit Rhythm</text>
     <line x1="468" y1="215" x2="876" y2="215" stroke="#262B36" stroke-width="1"/>
-    <rect x="469.50" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-02: 0 contributions</title></rect>
-    <rect x="483.10" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-03: 0 contributions</title></rect>
-    <rect x="496.70" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-04: 0 contributions</title></rect>
-    <rect x="510.30" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-05: 0 contributions</title></rect>
-    <rect x="523.90" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-06: 0 contributions</title></rect>
-    <rect x="537.50" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-07: 0 contributions</title></rect>
-    <rect x="551.10" y="207.00" width="10.60" height="7.00" rx="2" fill="#1C3659"><title>2026-12-08: 3 contributions</title></rect>
-    <rect x="564.70" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-09: 0 contributions</title></rect>
-    <rect x="578.30" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-10: 0 contributions</title></rect>
-    <rect x="591.90" y="207.00" width="10.60" height="7.00" rx="2" fill="#1C3659"><title>2026-12-11: 2 contributions</title></rect>
-    <rect x="605.50" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-12: 0 contributions</title></rect>
-    <rect x="619.10" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-13: 0 contributions</title></rect>
-    <rect x="632.70" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-14: 0 contributions</title></rect>
-    <rect x="646.30" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-15: 0 contributions</title></rect>
-    <rect x="659.90" y="207.00" width="10.60" height="7.00" rx="2" fill="#1C3659"><title>2026-12-16: 1 contributions</title></rect>
-    <rect x="673.50" y="207.00" width="10.60" height="7.00" rx="2" fill="#1C3659"><title>2026-12-17: 1 contributions</title></rect>
-    <rect x="687.10" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-18: 0 contributions</title></rect>
-    <rect x="700.70" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-19: 0 contributions</title></rect>
-    <rect x="714.30" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-20: 0 contributions</title></rect>
-    <rect x="727.90" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-21: 0 contributions</title></rect>
-    <rect x="741.50" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-22: 0 contributions</title></rect>
-    <rect x="755.10" y="203.82" width="10.60" height="10.18" rx="2" fill="#1C3659"><title>2026-12-23: 14 contributions</title></rect>
-    <rect x="768.70" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-24: 0 contributions</title></rect>
-    <rect x="782.30" y="200.91" width="10.60" height="13.09" rx="2" fill="#24528A"><title>2026-12-25: 18 contributions</title></rect>
-    <rect x="795.90" y="204.55" width="10.60" height="9.45" rx="2" fill="#1C3659"><title>2026-12-26: 13 contributions</title></rect>
-    <rect x="809.50" y="158.00" width="10.60" height="56.00" rx="2" fill="#5B9BF0"><title>2026-12-27: 77 contributions</title></rect>
-    <rect x="823.10" y="190.73" width="10.60" height="23.27" rx="2" fill="#24528A"><title>2026-12-28: 32 contributions</title></rect>
-    <rect x="836.70" y="176.91" width="10.60" height="37.09" rx="2" fill="#3875C4"><title>2026-12-29: 51 contributions</title></rect>
-    <rect x="850.30" y="184.18" width="10.60" height="29.82" rx="2" fill="#3875C4"><title>2026-12-30: 41 contributions</title></rect>
-    <rect x="863.90" y="207.00" width="10.60" height="7.00" rx="2" fill="#1C3659"><title>2026-12-31: 3 contributions</title></rect>
-    <text x="468" y="229" fill="#94A3B8" font-size="9.5" style="font-variant-numeric: tabular-nums;">2026-12-02</text>
-    <text x="876" y="229" text-anchor="end" fill="#94A3B8" font-size="9.5" style="font-variant-numeric: tabular-nums;">2026-12-31</text>
+    <rect x="469.50" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-03: 0 contributions</title></rect>
+    <rect x="483.10" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-04: 0 contributions</title></rect>
+    <rect x="496.70" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-05: 0 contributions</title></rect>
+    <rect x="510.30" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-06: 0 contributions</title></rect>
+    <rect x="523.90" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-07: 0 contributions</title></rect>
+    <rect x="537.50" y="207.00" width="10.60" height="7.00" rx="2" fill="#1C3659"><title>2026-12-08: 3 contributions</title></rect>
+    <rect x="551.10" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-09: 0 contributions</title></rect>
+    <rect x="564.70" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-10: 0 contributions</title></rect>
+    <rect x="578.30" y="207.00" width="10.60" height="7.00" rx="2" fill="#1C3659"><title>2026-12-11: 2 contributions</title></rect>
+    <rect x="591.90" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-12: 0 contributions</title></rect>
+    <rect x="605.50" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-13: 0 contributions</title></rect>
+    <rect x="619.10" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-14: 0 contributions</title></rect>
+    <rect x="632.70" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-15: 0 contributions</title></rect>
+    <rect x="646.30" y="207.00" width="10.60" height="7.00" rx="2" fill="#1C3659"><title>2026-12-16: 1 contributions</title></rect>
+    <rect x="659.90" y="207.00" width="10.60" height="7.00" rx="2" fill="#1C3659"><title>2026-12-17: 1 contributions</title></rect>
+    <rect x="673.50" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-18: 0 contributions</title></rect>
+    <rect x="687.10" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-19: 0 contributions</title></rect>
+    <rect x="700.70" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-20: 0 contributions</title></rect>
+    <rect x="714.30" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-21: 0 contributions</title></rect>
+    <rect x="727.90" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-22: 0 contributions</title></rect>
+    <rect x="741.50" y="205.83" width="10.60" height="8.17" rx="2" fill="#1C3659"><title>2026-12-23: 14 contributions</title></rect>
+    <rect x="755.10" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2026-12-24: 0 contributions</title></rect>
+    <rect x="768.70" y="203.50" width="10.60" height="10.50" rx="2" fill="#1C3659"><title>2026-12-25: 18 contributions</title></rect>
+    <rect x="782.30" y="206.42" width="10.60" height="7.58" rx="2" fill="#1C3659"><title>2026-12-26: 13 contributions</title></rect>
+    <rect x="795.90" y="169.08" width="10.60" height="44.92" rx="2" fill="#5B9BF0"><title>2026-12-27: 77 contributions</title></rect>
+    <rect x="809.50" y="195.33" width="10.60" height="18.67" rx="2" fill="#24528A"><title>2026-12-28: 32 contributions</title></rect>
+    <rect x="823.10" y="184.25" width="10.60" height="29.75" rx="2" fill="#3875C4"><title>2026-12-29: 51 contributions</title></rect>
+    <rect x="836.70" y="158.00" width="10.60" height="56.00" rx="2" fill="#5B9BF0"><title>2026-12-30: 96 contributions</title></rect>
+    <rect x="850.30" y="207.00" width="10.60" height="7.00" rx="2" fill="#1C3659"><title>2026-12-31: 7 contributions</title></rect>
+    <rect x="863.90" y="210.00" width="10.60" height="4.00" rx="2" fill="#1E2430"><title>2027-01-01: 0 contributions</title></rect>
+    <text x="468" y="229" fill="#94A3B8" font-size="9.5" style="font-variant-numeric: tabular-nums;">2026-12-03</text>
+    <text x="876" y="229" text-anchor="end" fill="#94A3B8" font-size="9.5" style="font-variant-numeric: tabular-nums;">2027-01-01</text>
 
     <text x="24" y="242" fill="#94A3B8" font-size="10">Auto-generated daily via GitHub Actions · 7-day streak</text>
   </g>
